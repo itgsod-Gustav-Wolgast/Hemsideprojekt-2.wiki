@@ -3,8 +3,12 @@
 
 ###Personas
 
-En typisk användare av skolhemsidan skulle kunna vara en förälder som vill ha uppdateringar vad som händer i skolan 
-och andra uppdateringar så som till exempel utflykter. Det skulle också kunna vara någon som är intresserad att skriva in sitt barn i skolan.
+Användare nr 1 av skolhemsidan skulle kunna vara en förälder som vill ha uppdateringar vad som händer i skolan 
+och andra uppdateringar så som till exempel utflykter.
+
+Användare nr 2 skulle kunna vara någon som är intresserad att skriva in sitt barn i skolan.
+
+Användare nr 3 är en elev som vill titta upp sitt schema.
 
 ###Kundbeskrivning
 
