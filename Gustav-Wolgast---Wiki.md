@@ -1,4 +1,4 @@
-#Hemsideprojekt-2 wiki! - Gustav Wolgast
+********************#Hemsideprojekt-2 wiki! - Gustav Wolgast
 
 
 ###Personas
@@ -16,14 +16,14 @@ Min kund som skulle kunna vara intresserad i en hemsida som denna skulle vara en
 
 ###Scenarios
 
-Scenario 1:
+**Scenario 1:**
 
 Karin är en mamma och har ingen aning om vilken skola hon ska sätta sitt barn i. Efter lite googlande kommer hon över skolhemsidan och läser lite information. Hon märker ganska snabbt att hon skulle vara intresserad att skriva in sitt barn och gör det sedan med informationen på sidan. 
 
-Scenario 2:
+**Scenario 2:**
 
 Per är en pappa till ett barn som är inskriven i  skolan och är på resa. Han vill ändå kolla lite vad de gör i skolan när han är borta så han går in på sidan för att få lite uppdateringar.
 
-Scenario 3:
+**Scenario 3:**
 
 Olle går på skolan och ska precis komma tillbaks från sitt sommarlov men han har ingen aning om när han börjar. Det Olle gör är att han går in på skolans hemsida och kollar upp schemat där så att han inte kommer sent.
