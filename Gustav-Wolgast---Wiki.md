@@ -1,4 +1,4 @@
-********************#Hemsideprojekt-2 wiki! - Gustav Wolgast
+#Hemsideprojekt-2 wiki! - Gustav Wolgast
 
 
 ###Personas
