@@ -27,3 +27,7 @@ Per är en pappa till ett barn som är inskriven i  skolan och är på resa. Han
 **Scenario 3:**
 
 Olle går på skolan och ska precis komma tillbaks från sitt sommarlov men han har ingen aning om när han börjar. Det Olle gör är att han går in på skolans hemsida och kollar upp schemat där så att han inte kommer sent.
+
+###Mockup
+
+http://imgur.com/dNPUc4w
